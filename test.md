@@ -1,1 +1,0 @@
-![legion_treemap](https://github.com/Lailloken/Lailloken-UI-Legacy/assets/61888437/991d14ba-6764-4fb8-ab41-6cc8c40bdcad)
